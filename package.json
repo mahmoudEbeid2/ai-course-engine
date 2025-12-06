@@ -9,7 +9,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@langchain/google-genai": "^2.0.4",
+    "firebase": "^12.6.0",
+    "fireworks-js": "^2.10.8",
+    "langchain": "^1.1.5",
     "next": "16.0.7",
+    "node-fetch": "^3.3.2",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
